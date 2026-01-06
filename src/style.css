@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    background-color: rgb(250, 248, 248) !important;
+    color: black !important;
+  }
+}
+
+@layer components {
+  /* Estilo base do Badge */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium transition-colors;
+  }
+
+  /* Variações de cores (Opcional, mas muito útil) */
+  .badge-success {
+    @apply bg-green-100 text-green-800 border border-green-200;
+  }
+
+  .badge-error {
+    @apply bg-red-100 text-red-800 border border-red-200;
+  }
+
+  .badge-info {
+    @apply bg-blue-100 text-blue-800 border border-blue-200;
+  }
+
+  .form-control {
+    /* 1. Base e Borda: mudei para gray-300 (mais suave) */
+    @apply w-full block px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm;
+    
+    /* 2. Reset de Outlines: evita que a borda preta do navegador apareça ao clicar */
+    @apply outline-none transition-all duration-200;
+    
+    /* 3. Estilo de Foco: quando clica, a borda fica azul e não preta */
+    @apply focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10;
+
+    /* 4. Cores de texto */
+    @apply text-base text-gray-900 placeholder:text-gray-400;
+  }
+
+  .btn {
+    /* Base: Sem fundo (transparent), apenas borda e texto */
+    @apply inline-flex items-center justify-center px-4 py-2 
+           bg-transparent border border-gray-300 rounded-md
+           text-sm font-medium text-gray-700
+           transition-all duration-200 cursor-pointer outline-none;
+  }
+
+
+
+
+}
