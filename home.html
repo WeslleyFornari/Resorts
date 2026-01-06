@@ -1,60 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <link rel="stylesheet" href="/src/style.css">
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src/style.css">
     <title>Resort</title>
 </head>
 
 <body class="bg-gray-50">
-<div class="container mx-auto px-4 py-6 space-y-4">
+    <div class="container mx-auto px-4 py-6 space-y-4">
 
-   <header>
-        <div class="h-24 flex items-center justify-between">
-            <div>
+        <header>
+            <div class="h-24 flex items-center justify-between">
+                <div>
                     LOGO
-            </div>
-            
-            <ul>
-                <li>
-                    <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Como Reservar</a>
-                    <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Sobre nós</a>
-                    <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Informações</a>
-                    <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Contato</a>
-                </li>
-            </ul>
-        </div>
-   </header>
+                </div>
 
-   <!-- MAin -->
-    <div class="w-full h-100 bg-cover bg-center bg-no-repeat text-white" style="background: url('./img/hero-image-1.png');">
-        <div class="mx-auto px-4 flex items-center text-center justify-center">
+                <ul class="flex items-center ml-auto space-x-4">
+                    <li>
+                        <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Como Reservar</a>
+                    </li>
+                    <li>
+                        <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Sobre nós</a>
+                    </li>
+                    <li>
+                        <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Informações</a>
+                    </li>
+                    <li>
+                        <a href="" class="text-sm text-gray-500 hover:text-gray-800 hover:underline">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- MAin -->
+        <div class="w-full h-100 bg-cover bg-center bg-no-repeat text-white"
+            style="background: url('./img/hero-image-1.png');">
+            <div class="mx-auto px-4 flex items-center text-center justify-center pt-12">
                 <div>
                     <h1 class="text-3xl mb-2">Onde você quer ir?</h1>
                     <p class="text-green-100">Escolha o estado e cidade para achar os melhores resorts.</p>
                 </div>
+            </div>
+            <div class="mx-auto px-4 flex items-center text-center justify-center mt-14">
+                <form action="" class="space-x-4">
+                    <select name="" id="" class="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500">
+                        <option value="">Escolha estado</option>
+                    </select>
+                    <select name="" id="" class="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500">
+                        <option value="">Escolha cidade</option>
+                    </select>
+
+                    <button class="bg-yellow-500 text-yellow-800 py-2 px-3 rounded inline-flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-4 me-2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+
+                        Pesquisar resorts</button>
+                </form>
+            </div>
         </div>
+
+        <!-- Destaques -->
         <div>
-            <form action="">
-                <select name="" id="">
-                    <option value="">Escolha estado</option>
-                </select>
-                <select name="" id="">
-                    <option value="">Escolha cidade</option>
-                </select>
+            <div class="py-10 flex text-gray-600">
+                <div class="space-y-2 pr-10">
+                    <div class="text-sm text-gray-400 font-semibold">RESORT EM DESTAQUE</div>
+                    <div class="text-2xl ">Ecoresort Praia do Forte Bahia</div>
+                    <div class="text-sm text-gray-400 font-semibold">Hotel qualidade 5 estrelas</div>
+                    <div class="text-sm text-gray-400 font-semibold">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste, sint atque debitis deleniti
+                            reprehenderit magni dolores unde laudantium recusandae aliquam dolorem, nulla fugiat quaerat
+                            eveniet aperiam accusantium doloribus? Nihil, consequuntur.</p>
+                    </div>
+                    <div class="text-sm text-gray-400 font-semibold">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iste, sint atque debitis deleniti
+                            reprehenderit magni dolores unde laudantium recusandae aliquam dolorem, nulla fugiat quaerat
+                            eveniet aperiam accusantium doloribus? Nihil, consequuntur.</p>
+                    </div>
+                    <div class="font-bold">
+                        <button class="bg-yellow-500 text-yellow-800 py-2 px-3 rounded inline-flex items-center mt-5">
+                            Solicitar reserva
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                                stroke="currentColor" class="size-4 ms-4">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                            </svg>
 
-               <button>Pesquisar resorts</button>
-            </form>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="flex-shrink-0 ml-auto">
+                    <img src="./img/featured-img.png" width="450">
+                </div>
+            </div>
         </div>
-        
+
+<!-- Resorts GRID -->
+        <div>
+            <h3 class="text-3xl text-gray-600 mx-auto text-center font-semibold mb-10">Conheça mais resorts</h3>
+
+            <div class="grid grid-cols-4 grid rows-2 gap-6">  
+                <div class="relative col-span-2 row-span-2 rounded-lg overflow-hidden">
+                   <div class="absolute bottom-0 p-2 text-white font-bold z-20">
+                         Beach Park Resort
+                    </div>
+                    <img src="./img/image-shadow.png" class="absolute bottom-0 h-20 z-10" alt="">
+                    <img src="./img/hotel-1.jpeg" class="object-cover w-full h-full">
+                </div>
+                <div class="relative col-span-2 rounded-lg overflow-hidden">
+                      <div class="absolute bottom-0 p-2 text-white font-bold z-20">
+                         Salinas do Marogogi Resort
+                    </div>
+                    <img src="./img/image-shadow.png" class="absolute bottom-0 h-20 z-10" alt="">
+                    <img src="./img/hotel-2.jpeg" alt="">
+                </div>
+                <div class="relative rounded-lg overflow-hidden">
+                      <div class="absolute bottom-0 p-2 text-white font-bold z-20">
+                         Grand Palladium
+                    </div>
+                    <img src="./img/image-shadow.png" class="absolute bottom-0 h-20 z-10" alt="">
+                    <img src="./img/hotel-3.jpeg" class="object-cover w-full h-full">
+                </div>
+                <div class="relative rounded-lg overflow-hidden">
+                      <div class="absolute bottom-0 p-2 text-white font-bold z-20">
+                         Arraial do cabo
+                    </div>
+                    <img src="./img/image-shadow.png" class="absolute bottom-0 h-20 z-10" alt="">
+                    <img src="./img/hotel-4.jpeg" alt="">
+                </div>
+            </div>
+        </div>
+
+<!-- Footer -->
+        <footer>
+            <div class="mx-auto px-4 flex items-center text-center justify-center mt-8">
+                <form action="" class="space-x-4">
+                    <select name="" id="" class="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500">
+                        <option value="">Escolha estado</option>
+                    </select>
+                    <select name="" id="" class="bg-gray-50 px-3 py-2 border border-gray-300 rounded text-gray-500">
+                        <option value="">Escolha cidade</option>
+                    </select>
+
+                    <button class="bg-yellow-500 text-yellow-800 py-2 px-3 rounded inline-flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-4 me-2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+
+                        Pesquisar resorts</button>
+                </form>
+            </div>
+            <div class="border-t border-gray-300 mt-9">
+                <div class="flex items-center justify-between mt-5">
+                    <div class="px-4 flex items-center">
+                        LOGO
+                    </div>
+                    <div class="flex items-center">
+                        <img src="./img/icon-facebook.png" class="px-2" alt="">
+                        <img src="./img/icon-instagram.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+<br><br><br><br>
+
+
+
+
     </div>
-  
-
-
-
-    
-</div>
 </body>
+
 </html>
